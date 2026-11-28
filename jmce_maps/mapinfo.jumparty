@@ -22,9 +22,12 @@ map JPAR04 "Konda's Magma Cave"
 	allowrespawn
 }
 
-map JPAR05 "Mr Fiat's Nightmare Pit"
+map JPAR05 "mr fiat's nightmare pit"
 {
-	music = "D_FIAT"
+	music = "JJ2LABM"
+	sky1 = "SKY3", 0
+	par = 210
+	next = map01
 }
 
 map JPAR06 "Hot Headed Bop 2"
