@@ -1,0 +1,11 @@
+// Miscellaneous Items.
+
+// Instant Respawn HJ Rune
+// For the speedrunners :-)
+Actor InstantHighJump : HighJumpRune 18181 {
+	Inventory.Respawntics 1
+}
+
+Actor InstantHealthBonus : HealthBonus 18182 {
+	Inventory.Respawntics 1
+}

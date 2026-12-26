@@ -1,0 +1,14 @@
+// Lots of decals in the houses you can enter.
+decal fezlogo 100
+{
+	pic FEZLOGO
+	x-scale 0.09375
+	y-scale 0.09375
+}
+
+decal gomez2 101
+{
+	pic GOMEZ2
+	x-scale 0.09375
+	y-scale 0.09375
+}

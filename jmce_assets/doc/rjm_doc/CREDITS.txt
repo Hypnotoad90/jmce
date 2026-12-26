@@ -18,6 +18,10 @@ Credits:
     Sean:                      Updating RJM01, RJM02, RJM03, RJM04
     Wirtualnosc:               Updating RJMOLD01, RJM03
     Enjay:                     For the liquid splashes
+    Disasterpiece: FEZ Sounds / Soundtrack
+    Polytron and Trapdoor: FEZ Level Idea, Textures, and Sounds
+    Agaures: Refining lots of textures and various contributions.
+    DoomJump Community: Supporting RJM tremendously.
 
     You, for playing Retromaze (or at least being bothered to read the
         credits)

@@ -60,7 +60,14 @@
 		par = 180
 		interpic = "RJMINT04"
 		intermusic = "R_DKCINT"
+		next = "RJM05"
+	}
+	
+	map RJM05 "Fez" {
+		music = "D_NULL"
+		par = 360
 		next = "RJMOLD01"
+		intermusic = "R_DKCINT"
 	}
 
 // ==============================================

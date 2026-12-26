@@ -95,3 +95,13 @@ Ma/pain25				MAOOF
 Ma/land					MALAND
 Ma/death				MADEAD
 Ma/Jump					MAJUMP
+
+// RJM05
+
+// Cube
+YCUBCL YCUBCL
+YCUBAS YCUBAS
+
+// Misc.
+D_NULL D_NULL
+FZGTOP FZGTOP

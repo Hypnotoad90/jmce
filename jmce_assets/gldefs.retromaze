@@ -11,3 +11,26 @@ glow {
 		hynukes
 	}
 }
+
+// RJM05
+// First world sky
+skybox FEZSKY1
+{
+	FZSKYS
+	FZSKYE
+	FZSKYS
+	FZSKYW
+	FZSKYT
+	FZSKYB
+}
+/*
+// Morning Sky
+skybox FEZSKY2 fliptop
+{
+	FYSKYN
+	FYSKYE
+	FYSKYS
+	FYSKYW
+	FYSKYT
+	FYSKYB
+}*/
